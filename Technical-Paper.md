@@ -1,0 +1,1 @@
+Here should be written down all technical aspects of this project... tbc
